@@ -22,7 +22,7 @@
 <br/>
 <br/>
 
-## :🌐: Website
+## :globe_with_meridians: Website
 
 <p align="center">
 <img src="image/website.png"/>
